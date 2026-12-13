@@ -4,7 +4,7 @@
 
 package:
   name: r-pinfsc50
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: pinfsc50_{{ version }}.tar.gz
@@ -16,7 +16,7 @@ source:
 
 build:
   noarch: generic
-  number: 2
+  number: 3
 
   rpaths:
     - lib/R/lib/
